@@ -529,6 +529,7 @@ inlined = false
 | `snapshot` | `none` / `always` / `event` | `none` | 入口是否请求快照 |
 | `skip` | 布尔值 | `false` | 匹配并占用地址，不加入观察点 |
 | `inlined` | 布尔值 | `false` | 同时选择 DWARF inline site |
+| `when` | 表 | 无条件 | 按 DWARF 类型存在与否启用规则；接受 `type_exists` 或 `type_missing` |
 
 `match` 的四个键都接受字符串或字符串数组：
 
